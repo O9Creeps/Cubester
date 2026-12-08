@@ -1,7 +1,12 @@
 # CUBESTER
 ## About Cubester (the language)
-The
-## Types
+The Cubester Programming Language Repository should contain the following things:
+- the official .sb3 file for the interpreter.
+- an XML file that you can upload as a User Defined Language if you choose to code .cubester files in Notepad++.
+- a folder with a few example .cubester programs you can run in the interpreter.
+
+
+## Data Types
 - str: string value
 - int: integer value
 - float: decimal value. can store integer
@@ -65,3 +70,4 @@ The
 - getMouse: sets value to a bool that says whether the mouse is down or not.
 - waitClick: pauses the program until the mouse clicks.
 
+## Control 
