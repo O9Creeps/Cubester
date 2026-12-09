@@ -2,9 +2,11 @@
 
 ## About Cubester (the language)
 The Cubester Programming Language Repository should contain the following things:
-- the official .sb3 file for the interpreter.
+- the official .sb3 file for the interpreter, made in NitroBolt, for use in NitroBolt.
 - an XML file that you can upload as a User Defined Language if you choose to code .cubester files in Notepad++.
 - a folder with a few example .cubester programs you can run in the interpreter.
+
+NOTE: NOT ALL THE COMMANDS THAT WILL BE ADDED ARE LISTED HERE. IF YOU THINK A DEFINITION OR A SECTION IS CUT OFF, THAT MEANS IT'S STILL A WORK IN PROGRESS.
 
 This Programming language is so complex, it turns THIS:
 ```python
