@@ -134,16 +134,19 @@ and you MUST signal the end of the loop/fold with this:
 
 
 ### Casting
+the following commands cast the variable/value, and then stores it to value.
 
-- toInt [m: bool, binary, counter, float]: turns [m] into a base 10 number, rounds, then stores to value.
+as always, you can't put a raw value, you have to put a variable.
 
-- toBinary [m: int, counter, float, bool]: rounds, turns [m] into a base 2 number, then stores to value.
+- toInt [m: bool, binary, counter, float, str]: turns [m] into a base 10 number and rounds
 
-- toString [m]: turns [m] into a string.
+- toBinary [m: int, counter, float, bool, str]: rounds, turns [m] into a base 2 number
 
-- toBoolean [m: string, counter, int, float, binary]: turns [m] into a boolean.
+- toStr [m: not Bolt, not Niche]: turns [m] into a string. if [m] is a Cube, it joins all the items together with NO spaces.
 
-  - If [m] is 0, "False", or "false", sets value to false.
+- toBool [m: string, counter, int, float, binary]: turns [m] into a boolean.
+
+  - If [m] is 0, "0", "False", or "false", sets value to false.
 
   - Else, sets value to true.
 
