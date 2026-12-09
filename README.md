@@ -1,12 +1,10 @@
 # CUBESTER
 
 ## About Cubester (the language)
-The Cubester Programming Language Repository should contain the following things:
-- the official .sb3 file for the interpreter, made in NitroBolt, for use in NitroBolt.
-- an XML file that you can upload as a User Defined Language if you choose to code .cubester files in Notepad++.
-- a folder with a few example .cubester programs you can run in the interpreter.
-
 NOTE: NOT ALL THE COMMANDS THAT WILL BE ADDED ARE LISTED HERE. IF YOU THINK A DEFINITION OR A SECTION IS CUT OFF, THAT MEANS IT'S STILL A WORK IN PROGRESS.
+
+Cubester is an unofficial esolang that requires a very weird interpreter that was made using NitroBolt.
+Most esolangs have a general theme or pattern, and if anything, this one is variables, variABLES, VARIABLES. You absolutely NEED them!
 
 This Programming language is so complex, it turns THIS:
 ```python
@@ -26,15 +24,25 @@ print fanta;
 end;
 ```
 Cool, right? It's just like Java! It makes everything way too complex for no reason at all and has you do all these niche things that most other languages don't!
-Also, you have to end every intended line with ;, otherwise it trips up in ways that I'm too lazy to fix right now.
+Also, you have to end every intended line with ;. 
+
+If you don't follow these very strict rules, the interpreter trips up in ways that I'm too lazy to fix right now.
+
+The Cubester Programming Language Repository should contain the following things:
+- the official .sb3 file for the interpreter, made in NitroBolt, for use in NitroBolt, because NitroBolt is awesome.
+- an XML file that you can upload as a User Defined Language if you choose to code .cubester files in Notepad++.
+- a folder with a few example .cubester programs you can run in the interpreter.
+
 
 ## About Cubester (the user)
 [Cubester](https://github.com/CubesterYT) (aka [CubesterYT](https://github.com/CubesterYT)) is one of the lead developers of the NitroBolt website, found at [this link](https://nitrobolt.org)! But he didn't help develop the interpreter for the language, because I'm making it all by myself! Fun!
 
 ## Data Types
+Cubester only has a few data types, with NO functionality to add classes/new types. Maybe in the future, but I'm not sure how to pull that off yet.
+These are the type names and what they are:
 - str: string value
 - int: integer value
-- float: decimal value. can store integer
+- float: decimal value. can store integer but MUST have exactly ONE period and have at least one number on each side of the period
 - bool: true or false
 - Bolt: function
 - Cube: list
@@ -159,4 +167,4 @@ and you MUST signal the end of the loop/fold with this:
 
 ## Flow Control
 
-- if [bool condition: variable]: cube
+- if [bool condition: variable]: marks the start of an if condition.
