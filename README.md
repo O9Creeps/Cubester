@@ -15,7 +15,8 @@ into THIS:
 ```
 new bool ifthen;
 new str fanta;
-value "fantastic!";
+value str "fantastic!";
+store fanta;
 value bool true;
 if ifthen;
 print fanta;
