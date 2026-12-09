@@ -18,6 +18,7 @@ new str fanta;
 value str "fantastic!";
 store fanta;
 value bool true;
+store ifthen;
 if ifthen;
 print fanta;
 end;
